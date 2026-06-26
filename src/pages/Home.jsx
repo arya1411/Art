@@ -4,24 +4,18 @@ import 'react-photo-view/dist/react-photo-view.css'
 const WA = 'https://wa.me/9429249053'
 
 const work = [
-  { src: '/images/pencil_portrait.png', title: 'Lady Portrait', type: 'Pencil' },
-  { src: '/images/couple_portrait.png', title: 'Romantic Couple', type: 'Couple' },
-  { src: '/images/family_portrait.png', title: 'Happy Family', type: 'Family' },
-  { src: '/images/pet_portrait.png', title: 'Pet Portrait', type: 'Pet' },
-  { src: '/images/custom_art.png', title: 'Floral Art', type: 'Custom' },
-  { src: '/images/pencil_portrait.png', title: 'Gentleman', type: 'Pencil' },
+  { src: '/images/img2.jpg', title: 'Small Kid', type: 'Pencil' },
+  { src: '/images/img3.jpg', title: 'Single Potrait ', type: 'Single' },
+  { src: '/images/img4.jpg', title: 'Grand Father', type: 'Anniversary' },
+  { src: '/images/img5.jpg', title: 'Marriage Photo', type: 'Marriage' },
+  { src: '/images/img6.jpg', title: 'Couple', type: 'Gift' },
+  { src: '/images/img7.jpg', title: 'Anniversary Gift', type: 'Couple' },
 ]
 
 const prices = [
-  { name: 'Basic', amount: '₹499', detail: '1 person, A4, 5–7 days' },
-  { name: 'Standard', amount: '₹999', detail: '2 people, A4, 4–5 days', pick: true },
-  { name: 'Premium', amount: '₹1999', detail: 'Group, custom size, 3–4 days' },
-]
-
-const words = [
-  { q: 'The details are incredible. Our sketch looks just like the photo.', n: 'Priya Sharma' },
-  { q: 'Beyond my expectations. Great communication and fast delivery.', n: 'Rohit Verma' },
-  { q: 'Best handmade sketch I have ever seen.', n: 'Sneha & Arjun' },
+  { name: 'A4', a1: '₹649' , a2: '₹499', detail: '21 * 29.7 cm ( Frame Size)' , bestfor : 'Couple , gift , Single Potrait'},
+  { name: 'A3', a1: '₹1099' , a2: '₹699', detail: '29.7 * 42 cm ( Frame Size)' ,  bestfor : 'Couple   , gift , Single Potrait'},
+  { name: 'A2', a1: '₹1699' , a2: '₹1399', detail: '42 * 59.4 cm ( Frame Size)' , bestfor : 'Couple , gift , Single Potrait' },
 ]
 
 export default function Home() {
@@ -35,7 +29,7 @@ export default function Home() {
           and deliver it safely to your doorstep.
         </p>
         <figure className="main-piece">
-          <img src="/images/hero_sketch.png" alt="Main portrait artwork" loading="eager" />
+          <img src="/images/img1.jpg" alt="Main portrait artwork" loading="eager" />
         </figure>
         <div className="intro-actions">
           <a href={WA} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
@@ -44,9 +38,9 @@ export default function Home() {
           <a href="#info" className="btn btn-ghost">Know More</a>
         </div>
         <ul className="intro-stats" aria-label="Studio statistics">
-          <li><strong>1200+</strong><span>Portraits</span></li>
-          <li><strong>800+</strong><span>Happy clients</span></li>
-          <li><strong>4.9/5</strong><span>Average rating</span></li>
+          <li><strong>100+</strong><span>Portraits</span></li>
+          <li><strong>62+</strong><span>Happy clients</span></li>
+          <li><strong>4.5/5</strong><span>Average rating</span></li>
         </ul>
       </section>
 
@@ -76,14 +70,7 @@ export default function Home() {
           </li>
         </ol>
 
-        <ul className="quotes">
-          {words.map((w, i) => (
-            <li key={i}>
-              <p>{w.q}</p>
-              <span>{w.n}</span>
-            </li>
-          ))}
-        </ul>
+     
       </section>
 
       <section id="work" className="block block-work">
@@ -118,7 +105,8 @@ export default function Home() {
                 <strong>{p.name}</strong>
                 <p>{p.detail}</p>
               </div>
-              <span>{p.amount}</span>
+              <span>with Frame {p.a1}</span>
+              <span>without Frame {p.a2}</span>
             </li>
           ))}
         </ul>
@@ -133,18 +121,18 @@ export default function Home() {
         <ul className="reach">
           <li>
             <a href={WA} target="_blank" rel="noopener noreferrer">+91 94292 49053</a>
-            <span>WhatsApp — fastest</span>
+            <span>Patel Prit </span>
           </li>
           <li>
             <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">@artandcraft</a>
             <span>Instagram</span>
           </li>
           <li>
-            <a href="mailto:artandcraft@email.com">artandcraft@email.com</a>
+            <a href="mailto:artandcraft@email.com">patelprit1199@gmail.com</a>
             <span>Email</span>
           </li>
         </ul>
-        <p className="hours">Mon – Sat, 10am – 8pm · Ships across India</p>
+        <p className="hours">Patel Prit</p>
       </section>
     </main>
   )
