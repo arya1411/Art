@@ -132,12 +132,14 @@ ul, ol {
 }
 
 .main-piece {
-  width: min(100%, 680px);
+  width: min(100%, 560px);
   border: 1px solid var(--line);
   border-radius: 12px;
   overflow: hidden;
   background: #1b2128;
   margin-bottom: 0;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .main-piece img {
@@ -300,6 +302,61 @@ ul, ol {
   margin-top: 8px;
 }
 
+.info-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.info-portrait {
+  border: 1px solid var(--line);
+  background: #1b2128;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.info-portrait img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+}
+
+.info-copy {
+  display: grid;
+  gap: 14px;
+}
+
+.info-kicker {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #7d8792;
+  margin-bottom: -2px;
+}
+
+.info-highlights {
+  display: grid;
+  gap: 10px;
+}
+
+.info-highlights li {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.info-highlights strong {
+  display: block;
+  font-size: 0.92rem;
+  margin-bottom: 4px;
+}
+
+.info-highlights span {
+  display: block;
+  font-size: 0.82rem;
+  color: #8e98a3;
+}
+
 .steps {
   max-width: 720px;
   margin-left: auto;
@@ -459,6 +516,11 @@ ul, ol {
   .intro {
     padding: 14px 0 24px;
     gap: 14px;
+  }
+
+  .info-grid {
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+    align-items: start;
   }
 
   .main-piece img {

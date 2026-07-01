@@ -29,7 +29,7 @@ export default function Home() {
           and deliver it safely to your doorstep.
         </p>
         <figure className="main-piece">
-          <img src="/images/img1.jpg" alt="Main portrait artwork" loading="eager" />
+          <img src="/images/img1.jpg" alt="Main portrait artwork" />
         </figure>
         <div className="intro-actions">
           <a href={WA} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
@@ -40,19 +40,46 @@ export default function Home() {
         <ul className="intro-stats" aria-label="Studio statistics">
           <li><strong>100+</strong><span>Portraits</span></li>
           <li><strong>62+</strong><span>Happy clients</span></li>
-          <li><strong>4.5/5</strong><span>Average rating</span></li>
+          <li><strong>4.3/5</strong><span>Average rating</span></li>
         </ul>
       </section>
 
       <section id="info" className="block">
         <div className="block-label">Info</div>
 
-        <div className="prose">
-          <p>
-            Art And Craft is a focused portrait studio in India. No prints, no filters,
-            no automation. Every piece is hand-drawn and made to order.
-          </p>
-          <p>Simple process, clear communication, and reliable delivery.</p>
+        <div className="info-grid">
+          <figure className="info-portrait">
+            <img src="/images/preet.jpeg" alt="Artist working in the studio" />
+          </figure>
+
+          <div className="info-copy">
+            <p className="info-kicker">Meet the artist</p>
+            <div className="prose">
+              <p>
+                Art And Craft is a focused portrait studio in India. No prints, no filters,
+                no automation. Every piece is hand-drawn and made to order.
+              </p>
+              <p>
+                Behind each artwork is a steady hand, patient detailing, and a process built
+                around your photo, your memory, and the mood you want to preserve.
+              </p>
+            </div>
+
+            <ul className="info-highlights" aria-label="Artist highlights">
+              <li>
+                <strong>Hand sketching</strong>
+                <span>Careful pencil work with layered shading and clean finishing.</span>
+              </li>
+              <li>
+                <strong>Personalized detail</strong>
+                <span>Every portrait is adjusted to the photo, size, and occasion.</span>
+              </li>
+              <li>
+                <strong>Reliable delivery</strong>
+                <span>Safe packaging and delivery that keeps the artwork protected.</span>
+              </li>
+            </ul>
+          </div>
         </div>
 
         <ol className="steps">
@@ -81,7 +108,7 @@ export default function Home() {
               <li key={i} className="gallery-card">
                 <PhotoView src={item.src}>
                   <button type="button" className="gallery-img" aria-label={`Open ${item.title}`}>
-                    <img src={item.src} alt={item.title} loading="lazy" />
+                    <img src={item.src} alt={item.title} />
                   </button>
                 </PhotoView>
                 <div className="gallery-meta">
@@ -124,7 +151,7 @@ export default function Home() {
             <span>Patel Prit </span>
           </li>
           <li>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">@artandcraft</a>
+            <a href="https://www.instagram.com/portrait_sketch_0411?igsh=MXhyamxqYjNjY2huZg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">@potrait_sketch_0411</a>
             <span>Instagram</span>
           </li>
           <li>
