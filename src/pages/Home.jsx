@@ -10,7 +10,7 @@ const gallery = [
   { src: '/images/img4.jpg', title: 'Grand Father', type: 'Anniversary' },
   { src: '/images/img5.jpg', title: 'Marriage Photo', type: 'Marriage' },
   { src: '/images/img6.jpg', title: 'Couple', type: 'Gift' },
-  { src: '/images/img7.jpg', title: 'Anniversary Gift', type: 'Couple' },
+  { src: '/images/img8.PNG', title: 'Personal Sketch', type: 'Couple' },
 ]
 
 const process = [
@@ -82,7 +82,7 @@ export default function Home() {
               <span>Portraits delivered</span>
             </div>
             <div>
-              <strong>62+</strong>
+              <strong>82+</strong>
               <span>Happy clients</span>
             </div>
             <div>
@@ -152,7 +152,7 @@ export default function Home() {
             <p className="section-label">Selected work</p>
             <h2>Gallery wall instead of a standard grid.</h2>
 
-            <Link to="/gallery" className="btn btn-secondary chapter-link">
+            <Link to="https://drive.google.com/file/d/1p9Iha6Pop9AiKajoc3TZpo8HK0zJNXOp/view?usp=sharing" className="btn btn-secondary chapter-link">
               Explore more
               <ArrowUpRight size={16} />
             </Link>
