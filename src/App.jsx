@@ -1,32 +1,31 @@
-import { Routes, Route } from 'react-router-dom'
+import { useEffect } from 'react'
+import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Home from './pages/Home'
-import './index.css'
+
+function Studio() {
+  const { hash } = useLocation()
+
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView()
+  }, [hash])
+
+  return (
+    <>
+      <a className="skip-link" href="#main">Skip to content</a>
+      <Navbar />
+      <Home />
+      <Footer />
+    </>
+  )
+}
 
 export default function App() {
   return (
-    <div className="shell">
-      <Routes>
-        <Route
-          path="/"
-          element={(
-            <>
-              <Navbar />
-              <Home />
-              <Footer />
-            </>
-          )}
-        />
-        <Route
-          path="/gallery"
-          element={(
-            <>
-              <Navbar />
-            </>
-          )}
-        />
-      </Routes>
-    </div>
+    <Routes>
+      <Route path="/" element={<Studio />} />
+      <Route path="/gallery" element={<Navigate to="/#gallery" replace />} />
+    </Routes>
   )
 }
